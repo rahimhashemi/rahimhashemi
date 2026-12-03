@@ -1,18 +1,42 @@
 # Hi, I'm Rahim Hashemi
 
-Backend engineer focused on Java, Spring Boot, and digital banking.
+**Java Backend Engineer | FinTech & Digital Banking | Backend Architecture**
 
-I work on authentication, financial service integrations, and microservices, with an emphasis on reliable workflows, clear APIs, and practical architecture.
+I design and build secure, reliable backend systems for financial services, with a focus on authentication, payment integrations, reactive APIs, and distributed workflows. I value pragmatic architecture, maintainable code, automated testing, and operational reliability.
 
-### Core technologies
+## Engineering focus
 
-Java · Spring Boot · Spring Security · WebFlux · SQL · IBM Db2 · PostgreSQL · Redis · Kafka · Docker
+- Digital banking, financial integrations, and secure API design
+- Distributed systems, microservices, and reactive programming
+- Authentication, session management, and application security
+- Data consistency, fault tolerance, and resilient provider integrations
+- Observability, automated testing, and continuous delivery
 
-### Selected projects
+## Technology stack
 
-- **[Secure Auth Service](https://github.com/rahimhashemi/secure-auth-service)** — A Spring Boot authentication project exploring JWT access tokens, refresh token rotation, session revocation, and audit logging.
-- **[Crypto Intelligence Engine](https://github.com/rahimhashemi/open-source-crypto-intelligence-engine)** — A Java 21 market data backend with candle ingestion, validation, and storage. Currently in development.
+| Area | Technologies |
+| --- | --- |
+| Backend | Java, Spring Boot, Spring WebFlux, Reactor, Spring Security |
+| Data & messaging | PostgreSQL, IBM Db2, Redis, Kafka |
+| Infrastructure & quality | Docker, Linux, Maven, GitHub Actions, GitLab CI, Splunk |
+| Data analysis | Python, statistical modeling, Monte Carlo simulation |
 
-### Engineering interests
+## Selected public projects
 
-Authentication and security, reactive services, resilient integrations, and data consistency in distributed systems.
+| Project | Focus |
+| --- | --- |
+| [Secure Auth Service](https://github.com/rahimhashemi/secure-auth-service) | Security-focused authentication portfolio project: JWT, refresh token rotation, session revocation, TOTP MFA, Redis rate limiting, audit logging, and integration tests. |
+| [Champions Path](https://github.com/rahimhashemi/champions-path) | Reproducible football forecasts using calibrated match models, Monte Carlo simulation, and backtesting. |
+| [Crypto Intelligence Engine](https://github.com/rahimhashemi/open-source-crypto-intelligence-engine) | Java 21 market data backend with validated candle ingestion, PostgreSQL persistence, and a multi-module architecture. Early-stage development. |
+
+## Independent product engineering
+
+- **CoinScope** — Crypto market monitoring, exchange integrations, and alerting.
+- **DealHunter** — Price monitoring, deal discovery, and historical price analysis.
+- **FreelanceHunter** — Freelance opportunity aggregation, filtering, and skill-based scoring.
+
+These independent projects are currently private; their source code is not publicly available.
+
+## Engineering principles
+
+Keep designs simple, document trade-offs, test critical workflows, and build for reliability and maintainability.
