@@ -1,10 +1,16 @@
-# Rahim Hashemi
+<div align="center">
 
-**Java Backend Engineer · FinTech & Digital Banking · Backend Architecture**
+![Rahim Hashemi — Java Backend Engineer, FinTech and Digital Banking](assets/banner.svg)
+
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/rahim-hashemi-shahraki/) [![Engineering portfolio](assets/portfolio.svg)](https://rahimhashemi.github.io/) [![Download English CV](assets/cv.svg)](https://rahimhashemi.github.io/rahim-hashemi-cv.pdf)
+
+[پورتفولیو فارسی](https://rahimhashemi.github.io/fa/) · [Technical resume](https://rahimhashemi.github.io/resume/)
+
+</div>
+
+## About me
 
 I design and build backend systems for digital banking and financial services, with a focus on secure APIs, reactive workflows and reliable integrations.
-
-**[Engineering portfolio](https://rahimhashemi.github.io/)** · [پورتفولیو فارسی](https://rahimhashemi.github.io/fa/) · **[Technical resume](https://rahimhashemi.github.io/resume/)** · [Download CV (PDF, English)](https://rahimhashemi.github.io/rahim-hashemi-cv.pdf)
 
 ## Engineering focus
 
@@ -32,6 +38,8 @@ These independent products have private source code. Their public case studies d
 
 ## Technology stack
 
+![Technology stack: Java, Spring Boot, WebFlux, Reactor, Spring Security, PostgreSQL, IBM Db2, Redis, Kafka, Docker, Linux, Maven, GitHub Actions, GitLab CI, Splunk and Python](assets/tech-stack.svg)
+
 | Area | Technologies |
 | --- | --- |
 | Backend & integration | Java, Spring Boot, Spring WebFlux, Reactor, REST APIs |
@@ -39,8 +47,20 @@ These independent products have private source code. Their public case studies d
 | Reliability & delivery | Docker, Linux, Maven, GitHub Actions, GitLab CI, Splunk |
 | Data & modeling | Python, statistical modeling, Monte Carlo simulation |
 
+## GitHub activity
+
+[![Public repository snapshot: repository count, primary languages and latest push](assets/github-stats.svg)](data/public-stats.json)
+
+[View native contribution activity](https://github.com/rahimhashemi#contribution-activity) · [Browse public repositories](https://github.com/rahimhashemi?tab=repositories) · [Snapshot methodology](docs/profile.md)
+
+The snapshot counts owned public non-fork, non-archived repositories, excluding this profile. Primary languages are counted by repository, not code volume or proficiency. Updated weekly when the aggregate changes; the native GitHub graph is the source for contribution activity.
+
 ## Engineering principles
 
 Keep designs simple, document trade-offs, test critical workflows, and build for reliability and maintainability.
 
-Explore the [portfolio](https://rahimhashemi.github.io/) for architecture, project boundaries and technical evidence.
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/rahim-hashemi-shahraki/) · [Engineering portfolio](https://rahimhashemi.github.io/) · [Technical resume](https://rahimhashemi.github.io/resume/)
+
+For project-specific feedback, use the relevant public repository.
