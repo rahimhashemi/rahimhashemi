@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="218" viewBox="0 0 900 218" role="img" aria-labelledby="title desc">
+<title id="title">Rahim Hashemi — Java Backend Engineer</title><desc id="desc">FinTech, digital banking and backend architecture</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b172a"/><stop offset="1" stop-color="#12334a"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="216" rx="18" fill="url(#bg)" stroke="#30455d"/>
+<g fill="none" stroke="#2dd4bf" opacity=".55" stroke-width="2"><path d="M695 45h66l48 48v66h-66l-48-48z"/><path d="M743 45v48h66M695 111h48v48M743 93v18M761 45l48 48"/><circle cx="695" cy="45" r="5" fill="#2dd4bf"/><circle cx="809" cy="159" r="5" fill="#2dd4bf"/><circle cx="743" cy="111" r="5" fill="#2dd4bf"/></g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><rect x="36" y="33" width="38" height="4" rx="2" fill="#2dd4bf"/><text x="36" y="58" font-size="13" letter-spacing="2" font-weight="700" fill="#5eead4">ENGINEERING · RELIABILITY · SECURITY</text><text x="36" y="109" font-size="43" font-weight="750" fill="#f8fafc">Rahim Hashemi</text><text x="36" y="146" font-size="23" font-weight="600" fill="#dbeafe">Java Backend Engineer</text><text x="36" y="179" font-size="17" fill="#b8c9dd">FinTech · Digital Banking · Backend Architecture</text></g></svg>

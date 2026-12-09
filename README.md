@@ -1,42 +1,66 @@
-# Hi, I'm Rahim Hashemi
+<div align="center">
 
-**Java Backend Engineer | FinTech & Digital Banking | Backend Architecture**
+![Rahim Hashemi — Java Backend Engineer, FinTech and Digital Banking](assets/banner.svg)
 
-I design and build secure, reliable backend systems for financial services, with a focus on authentication, payment integrations, reactive APIs, and distributed workflows. I value pragmatic architecture, maintainable code, automated testing, and operational reliability.
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/rahim-hashemi-shahraki/) [![Engineering portfolio](assets/portfolio.svg)](https://rahimhashemi.github.io/) [![Download English CV](assets/cv.svg)](https://rahimhashemi.github.io/rahim-hashemi-cv.pdf)
+
+[پورتفولیو فارسی](https://rahimhashemi.github.io/fa/) · [Technical resume](https://rahimhashemi.github.io/resume/)
+
+</div>
+
+## About me
+
+I design and build backend systems for digital banking and financial services, with a focus on secure APIs, reactive workflows and reliable integrations.
 
 ## Engineering focus
 
-- Digital banking, financial integrations, and secure API design
-- Distributed systems, microservices, and reactive programming
-- Authentication, session management, and application security
-- Data consistency, fault tolerance, and resilient provider integrations
-- Observability, automated testing, and continuous delivery
-
-## Technology stack
-
-| Area | Technologies |
-| --- | --- |
-| Backend | Java, Spring Boot, Spring WebFlux, Reactor, Spring Security |
-| Data & messaging | PostgreSQL, IBM Db2, Redis, Kafka |
-| Infrastructure & quality | Docker, Linux, Maven, GitHub Actions, GitLab CI, Splunk |
-| Data analysis | Python, statistical modeling, Monte Carlo simulation |
+- **Financial workflows:** payment integrations, secure API design, data validation and explicit failure handling.
+- **Security and architecture:** authentication, session lifecycle, distributed workflows and reactive services.
+- **Operational reliability:** data consistency, fault tolerance, observability, automated testing and continuous delivery.
 
 ## Selected public projects
 
-| Project | Focus |
+| Project | Engineering evidence |
 | --- | --- |
-| [Secure Auth Service](https://github.com/rahimhashemi/secure-auth-service) | Security-focused authentication portfolio project: JWT, refresh token rotation, session revocation, TOTP MFA, Redis rate limiting, audit logging, and integration tests. |
-| [Champions Path](https://github.com/rahimhashemi/champions-path) | Reproducible football forecasts using calibrated match models, Monte Carlo simulation, and backtesting. |
-| [Crypto Intelligence Engine](https://github.com/rahimhashemi/open-source-crypto-intelligence-engine) | Java 21 market data backend with validated candle ingestion, PostgreSQL persistence, and a multi-module architecture. Early-stage development. |
+| [Secure Auth Service](https://github.com/rahimhashemi/secure-auth-service) · [Case study](https://rahimhashemi.github.io/projects/secure-auth-service/) | Refresh token rotation, revocable sessions, challenge-based TOTP MFA, Redis rate limiting and integration tests. A security-focused portfolio implementation, not a production identity provider. |
+| [Champions Path](https://github.com/rahimhashemi/champions-path) · [Case study](https://rahimhashemi.github.io/projects/champions-path/) | Calibrated match probabilities and Monte Carlo simulation. The documented match-level backtest reports 3.2% lower log loss versus raw Elo on 144 validation matches; tournament-level accuracy remains unverified. |
+| [Crypto Intelligence Engine](https://github.com/rahimhashemi/open-source-crypto-intelligence-engine) · [Case study](https://rahimhashemi.github.io/projects/crypto-intelligence-engine/) | Early-stage Java 21 market-data backend with validated manual candle ingestion, idempotent PostgreSQL persistence and a multi-module architecture. |
 
 ## Independent product engineering
 
-- **CoinScope** — Crypto market monitoring, exchange integrations, and alerting.
-- **DealHunter** — Price monitoring, deal discovery, and historical price analysis.
-- **FreelanceHunter** — Freelance opportunity aggregation, filtering, and skill-based scoring.
+| Project | Focus | Status |
+| --- | --- | --- |
+| [CoinScope](https://rahimhashemi.github.io/projects/coinscope/) | Normalized exchange observations, depth-aware estimates and freshness-aware cached market views. | Beta · [Public beta site](https://coinscope.arzmind.ir) |
+| [DealHunter](https://rahimhashemi.github.io/projects/dealhunter/) | Persian product matching, price history and explainable deal screening. | Prototype |
+| [FreelanceHunter](https://rahimhashemi.github.io/projects/freelancehunter/) | Skill-based opportunity ranking, versioned personal tracking and atomic history updates. | Personal tool |
 
-These independent projects are currently private; their source code is not publicly available.
+These independent products have private source code. Their public case studies describe engineering decisions and limitations, not employer deliverables or verified production guarantees.
+
+## Technology stack
+
+![Technology stack: Java, Spring Boot, WebFlux, Reactor, Spring Security, PostgreSQL, IBM Db2, Redis, Kafka, Docker, Linux, Maven, GitHub Actions, GitLab CI, Splunk and Python](assets/tech-stack.svg)
+
+| Area | Technologies |
+| --- | --- |
+| Backend & integration | Java, Spring Boot, Spring WebFlux, Reactor, REST APIs |
+| Security & consistency | Spring Security, authentication, sessions, PostgreSQL, IBM Db2, Redis, Kafka |
+| Reliability & delivery | Docker, Linux, Maven, GitHub Actions, GitLab CI, Splunk |
+| Data & modeling | Python, statistical modeling, Monte Carlo simulation |
+
+## GitHub activity
+
+[![Public repository snapshot: repository count, primary languages and latest push](assets/github-stats.svg)](data/public-stats.json)
+
+[View native contribution activity](https://github.com/rahimhashemi#contribution-activity) · [Browse public repositories](https://github.com/rahimhashemi?tab=repositories) · [Snapshot methodology](docs/profile.md)
+
+The snapshot counts owned public non-fork, non-archived repositories, excluding this profile. Primary languages are counted by repository, not code volume or proficiency. Updated weekly when the aggregate changes; the native GitHub graph is the source for contribution activity.
 
 ## Engineering principles
 
 Keep designs simple, document trade-offs, test critical workflows, and build for reliability and maintainability.
+
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/rahim-hashemi-shahraki/) · [Engineering portfolio](https://rahimhashemi.github.io/) · [Technical resume](https://rahimhashemi.github.io/resume/)
+
+For project-specific feedback, use the relevant public repository.

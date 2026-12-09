@@ -1,0 +1,23 @@
+# Profile design and public statistics
+
+The profile README uses repository-local SVGs with a fixed navy/teal palette and accessible labels. The contact links point to the owner-approved LinkedIn profile, public portfolio and English CV. The text technology table remains available independently of images. No external badge, analytics, profile-view counter or statistics service is used.
+
+## Statistics
+
+The initial aggregate was calculated on 9 December 2026 from 18 public repositories returned by a repository search, with each repository's public metadata checked individually. The archived repository and the profile repository were excluded, leaving 16 eligible repositories, 15 with a primary language and one unclassified. The initial search may not be exhaustive; the first successful scheduled or manual refresh reconciles it with the paginated public REST listing.
+
+The refresh reads GitHub's unauthenticated public user repository endpoint, with explicit owner, public, non-fork, non-archived and non-profile filters. It stores only aggregate counts, primary language labels and the latest push date in UTC. No private repository data, personal access token or contribution scraping is needed. The language breakdown counts repositories, not bytes, commits or skill. A push can be automated or by another contributor; the date is not a personal activity metric. The card does not claim contribution totals or streaks. Use the native contribution graph for that information.
+
+The weekly workflow runs Mondays at 07:30 UTC, and can be dispatched manually after merge. PR and master push verification is read-only. Only the scheduled/manual master refresh job has contents:write; it commits the two aggregate files only when they change. Failed fetches, malformed data or non-fast-forward pushes fail without publishing a replacement. Branch protection or disabled scheduled workflows may require owner intervention. No forced pushes or personal access token.
+
+## Local verification
+
+Use Node.js 22 or newer (no npm dependencies):
+
+```sh
+node --test scripts/profile-stats.test.mjs
+node scripts/profile-stats.mjs --check
+node scripts/profile-stats.mjs --refresh
+````
+
+The final command needs public GitHub API access. Inspect the diff before committing. After merge, manually run the workflow once and review the rendered GitHub profile in both themes and on mobile. Profile sidebar links and pinned repositories are managed through GitHub settings, not README changes.
