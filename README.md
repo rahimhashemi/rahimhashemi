@@ -16,6 +16,8 @@ Java backend engineer focused on digital banking, financial services and reliabl
 
 ## Engineering evidence at a glance
 
+[Detailed engineering evidence matrix](docs/engineering-evidence.md) — source, tests, reports and explicit limitations.
+
 | Capability | Evidence to review |
 | --- | --- |
 | Authentication and session security | [Secure Auth source](https://github.com/rahimhashemi/secure-auth-service) · [Token rotation article](https://rahimhashemi.github.io/blog/refresh-token-rotation/) |
