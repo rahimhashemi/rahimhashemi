@@ -4,7 +4,7 @@
 
 [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/rahim-hashemi-shahraki/) [![Engineering portfolio](assets/portfolio.svg)](https://rahimhashemi.github.io/) [![Download English CV](assets/cv.svg)](https://rahimhashemi.github.io/rahim-hashemi-cv.pdf)
 
-[پورتفولیو فارسی](https://rahimhashemi.github.io/fa/) · [Technical resume](https://rahimhashemi.github.io/resume/)
+[پورتفولیو فارسی](https://rahimhashemi.github.io/fa/) · [Technical resume](https://rahimhashemi.github.io/resume/) · [رزومه فارسی (PDF)](https://rahimhashemi.github.io/rahim-hashemi-cv-fa.pdf)
 
 </div>
 
@@ -35,6 +35,15 @@ I design and build backend systems for digital banking and financial services, w
 | [FreelanceHunter](https://rahimhashemi.github.io/projects/freelancehunter/) | Skill-based opportunity ranking, versioned personal tracking and atomic history updates. | Personal tool |
 
 These independent products have private source code. Their public case studies describe engineering decisions and limitations, not employer deliverables or verified production guarantees.
+
+## Technical writing
+
+[English blog](https://rahimhashemi.github.io/blog/) · [وبلاگ فارسی](https://rahimhashemi.github.io/fa/blog/)
+
+| Article | Focus | فارسی |
+| --- | --- | --- |
+| [Refresh token rotation](https://rahimhashemi.github.io/blog/refresh-token-rotation/) | Session lifecycle, token reuse and security trade-offs. | [نسخه فارسی](https://rahimhashemi.github.io/fa/blog/refresh-token-rotation/) |
+| [Market-data freshness](https://rahimhashemi.github.io/blog/market-data-freshness/) | Freshness-aware market views and reliability trade-offs. | [نسخه فارسی](https://rahimhashemi.github.io/fa/blog/market-data-freshness/) |
 
 ## Technology stack
 

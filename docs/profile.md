@@ -1,6 +1,10 @@
 # Profile design and public statistics
 
-The profile README uses repository-local SVGs with a fixed navy/teal palette and accessible labels. The contact links point to the owner-approved LinkedIn profile, public portfolio and English CV. The text technology table remains available independently of images. No external badge, analytics, profile-view counter or statistics service is used.
+The profile README uses repository-local SVGs with a fixed navy/teal palette and accessible labels. The contact links point to the owner-approved LinkedIn profile, public portfolio and both localized PDF resumes. The text technology table remains available independently of images. No external badge, analytics, profile-view counter or statistics service is used.
+
+## Portfolio integration
+
+The README links to both blog indexes and selected bilingual articles, plus the Persian PDF resume. Keep article links paired by slug. Before updating these links, verify the portfolio master deployment and its deployed-resource checks; after merging, review the rendered profile and open the links manually. The portfolio owns article content and PDF generation; do not duplicate them here.
 
 ## Statistics
 
