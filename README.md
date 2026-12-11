@@ -10,7 +10,19 @@
 
 ## About me
 
-I design and build backend systems for digital banking and financial services, with a focus on secure APIs, reactive workflows and reliable integrations.
+Java backend engineer focused on digital banking, financial services and reliable distributed workflows. I design secure APIs, reactive integrations and data-consistent services using Spring Boot, WebFlux, Reactor, relational databases and Redis.
+
+**Start here:** [Technical resume](https://rahimhashemi.github.io/resume/) · [Security case study](https://rahimhashemi.github.io/projects/secure-auth-service/) · [Market-data case study](https://rahimhashemi.github.io/projects/coinscope/) · [LinkedIn](https://www.linkedin.com/in/rahim-hashemi-shahraki/)
+
+## Engineering evidence at a glance
+
+| Capability | Evidence to review |
+| --- | --- |
+| Authentication and session security | [Secure Auth source](https://github.com/rahimhashemi/secure-auth-service) · [Token rotation article](https://rahimhashemi.github.io/blog/refresh-token-rotation/) |
+| Market-data reliability and freshness | [CoinScope case study](https://rahimhashemi.github.io/projects/coinscope/) · [Freshness article](https://rahimhashemi.github.io/blog/market-data-freshness/) |
+| Statistical validation and simulation | [Champions Path source](https://github.com/rahimhashemi/champions-path) · [Case study](https://rahimhashemi.github.io/projects/champions-path/) |
+
+Public source repositories support direct code review; private product case studies provide design context, not independent verification.
 
 ## Engineering focus
 
@@ -68,8 +80,4 @@ The snapshot counts owned public non-fork, non-archived repositories, excluding 
 
 Keep designs simple, document trade-offs, test critical workflows, and build for reliability and maintainability.
 
-## Connect with me
-
-[LinkedIn](https://www.linkedin.com/in/rahim-hashemi-shahraki/) · [Engineering portfolio](https://rahimhashemi.github.io/) · [Technical resume](https://rahimhashemi.github.io/resume/)
-
-For project-specific feedback, use the relevant public repository.
+For project-specific feedback, use the relevant public repository; for professional contact, use the LinkedIn link above.
