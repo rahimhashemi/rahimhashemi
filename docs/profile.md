@@ -6,6 +6,10 @@ The profile README uses repository-local SVGs with a fixed navy/teal palette and
 
 The README links to both blog indexes and selected bilingual articles, plus the Persian PDF resume. Keep article links paired by slug. Before updating these links, verify the portfolio master deployment and its deployed-resource checks; after merging, review the rendered profile and open the links manually. The portfolio owns article content and PDF generation; do not duplicate them here.
 
+## Recruiter navigation
+
+Keep the opening summary concise and the Start here links limited to the resume, representative case studies and professional contact. The evidence table maps capabilities to existing public source or published case studies; private product descriptions are not independent validation. Reuse verified portfolio routes, avoid unsupported job titles or performance claims, and review the rendered links on mobile and desktop after merge. No additional runtime dependencies or external link-checking service is required.
+
 ## Statistics
 
 The initial aggregate was calculated on 9 December 2026 from 18 public repositories returned by a repository search, with each repository's public metadata checked individually. The archived repository and the profile repository were excluded, leaving 16 eligible repositories, 15 with a primary language and one unclassified. The initial search may not be exhaustive; the first successful scheduled or manual refresh reconciles it with the paginated public REST listing.
