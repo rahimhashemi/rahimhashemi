@@ -33,3 +33,7 @@ The final command needs public GitHub API access. Inspect the diff before commit
 ## Project quality snapshot
 
 The existing weekly/manual refresh also queries the latest master push run for three explicitly selected public workflows. It uses unauthenticated public API access, bounded request timeouts and no private data. HTTP or malformed-response failures stop the refresh before publication; the prior dated snapshot remains visible. Empty results are Unknown. The initial snapshot is explicitly unobserved. Run `node --test scripts/project-quality.test.mjs` locally; `node scripts/project-quality.mjs` requires API access. No test counts, coverage or release status are inferred from workflow conclusions.
+
+## Profile consistency
+
+Run `node --test scripts/profile-consistency.test.mjs` and `node scripts/profile-consistency.mjs` for offline checks of local Markdown targets, required resume links and bilingual article pairs. Scheduled/manual master runs additionally check portfolio HTTP responses, same-origin redirects and PDF content types in a separate read-only job. Network failures fail that job, not PR verification or snapshot refresh. The parser supports the simple inline Markdown links used here, not arbitrary Markdown or anchor validation. These checks do not compare translated prose, PDF contents, job titles or numerical claims; those remain editorial review tasks. The portfolio owns its bilingual profile data and PDF generation.
