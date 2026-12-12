@@ -24,7 +24,9 @@ Java backend engineer focused on digital banking, secure APIs, reactive workflow
 
 ## Technology stack
 
-![Java, Spring Boot, WebFlux, Reactor, PostgreSQL, IBM Db2, Redis, Kafka, Docker, Linux, Maven and GitHub Actions](assets/stack-compact.svg)
+![Core: Java, Spring Boot, Spring Security, WebFlux, Reactor, IBM Db2, PostgreSQL, Redis, Kafka. Delivery: Docker, Linux, Maven, GitHub Actions, GitLab CI, Liquibase, Flyway, JUnit 5, Splunk. Additional: Python, React, TypeScript, Astro.](assets/stack-compact.svg)
+
+Additional engineering tools: R2DBC · Mockito · Testcontainers · Docker Compose.
 
 ## Technical writing
 
