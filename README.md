@@ -24,7 +24,17 @@ Java backend engineer focused on digital banking, secure APIs, reactive workflow
 
 ## Technology stack
 
-![Core: Java, Spring Boot, Spring Security, WebFlux, Reactor, IBM Db2, PostgreSQL, Redis, Kafka. Delivery: Docker, Linux, Maven, GitHub Actions, GitLab CI, Liquibase, Flyway, JUnit 5, Splunk. Additional: Python, React, TypeScript, Astro.](assets/stack-compact.svg)
+**Core expertise** — Java · IBM Db2 · WebFlux / Reactor
+
+![Spring Boot](assets/stack/spring-boot.svg) ![Spring Security](assets/stack/spring-security.svg) ![PostgreSQL](assets/stack/postgresql.svg) ![Redis](assets/stack/redis.svg) ![Kafka](assets/stack/kafka.svg)
+
+**Engineering & delivery**
+
+![Docker](assets/stack/docker.svg) ![Linux](assets/stack/linux.svg) ![Maven](assets/stack/maven.svg) ![GitHub Actions](assets/stack/github-actions.svg) ![GitLab CI](assets/stack/gitlab-ci.svg) ![Liquibase](assets/stack/liquibase.svg) ![Flyway](assets/stack/flyway.svg) ![JUnit 5](assets/stack/junit-5.svg) ![Splunk](assets/stack/splunk.svg)
+
+**Additional technologies**
+
+![Python](assets/stack/python.svg) ![React](assets/stack/react.svg) ![TypeScript](assets/stack/typescript.svg) ![Astro](assets/stack/astro.svg)
 
 Additional engineering tools: R2DBC · Mockito · Testcontainers · Docker Compose.
 
