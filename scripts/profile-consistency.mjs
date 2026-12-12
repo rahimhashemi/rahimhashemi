@@ -38,13 +38,13 @@ export function checkRequired(markdown) {
 async function main() {
   const readme = await readFile(resolve(root,'README.md'),'utf8');
   checkRequired(readme);
-  for (const name of ['README.md','docs/profile.md','docs/engineering-evidence.md','docs/project-quality.md']) {
+  for (const name of ['README.md','docs/profile.md','docs/engineering-evidence.md','docs/project-quality.md','docs/profile-details.md']) {
     const file = resolve(root,name);
     await checkLocal(await readFile(file,'utf8'),file);
   }
   if (process.argv.includes('--remote')) {
     const failures = [];
-    for (const url of portfolioTargets(readme)) {
+    for (const url of new Set([...portfolioTargets(readme), ...portfolioTargets(await readFile(resolve(root,'docs/profile-details.md'),'utf8'))])) {
       try { await checkRemote(url); } catch (error) { failures.push(error.message); }
     }
     if (failures.length) throw new Error(failures.join('\n'));

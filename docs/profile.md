@@ -41,3 +41,7 @@ Run `node --test scripts/profile-consistency.test.mjs` and `node scripts/profile
 ## Product interface previews
 
 The profile links to one published portfolio screenshot per product when a gallery exists. The portfolio owns the media, captions and capture context; no image duplication or synthetic screenshots. Keep preview links within the portfolio origin so scheduled profile link checks include the image URLs. Review the rendered profile on mobile and desktop and verify public image delivery after deployment. DealHunter remains text-only until an approved real screenshot is available. Screenshots are historical interface captures, not live market or project data.
+
+## Minimal profile layout
+
+The root README is a concise landing page with three representative projects, a text-only technology stack and direct contact/resume links. Detailed project descriptions, interface previews and article content belong in the portfolio; engineering evidence and CI snapshots remain in their existing documents. The previous expanded profile is retained in [project and writing index](profile-details.md). Keep the required resume links in the root README. Review the rendered profile after merge.
