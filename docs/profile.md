@@ -53,3 +53,7 @@ Three local contact badges and a compact two-row technology graphic keep the roo
 ## Technology icon refinement
 
 The compact graphic separates core expertise, engineering tools and additional technologies; categories are editorial, not proficiency certifications. Brand icon paths are sourced from [Simple Icons](https://github.com/simple-icons/simple-icons), with local presentation colors. Java, Db2 and WebFlux/Reactor use text marks rather than unverified logos. Brand trademarks remain with their respective owners. No external runtime image requests. Review readability on narrow screens.
+
+## Responsive stack presentation
+
+Independent local SVG icons replace the fixed-width stack panel in the root README. Markdown headings and inline images allow wrapping on narrow screens. Icon paths reuse the existing Simple Icons artwork with brand-inspired colors; Java, Db2 and WebFlux/Reactor remain readable text. Neutral label backgrounds support both themes. The previous graphic is retained for compatibility. Review actual GitHub rendering after merge.
