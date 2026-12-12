@@ -49,3 +49,7 @@ The root README is a concise landing page with three representative projects, a 
 ## Visual polish
 
 Three local contact badges and a compact two-row technology graphic keep the root README short. Technology tiles use original typographic abbreviations, not official vendor logos. Project status is plain text to avoid decorative badge clutter. No external badge service or new dependencies. Review both GitHub themes and narrow screens after merge.
+
+## Technology icon refinement
+
+The compact graphic separates core expertise, engineering tools and additional technologies; categories are editorial, not proficiency certifications. Brand icon paths are sourced from [Simple Icons](https://github.com/simple-icons/simple-icons), with local presentation colors. Java, Db2 and WebFlux/Reactor use text marks rather than unverified logos. Brand trademarks remain with their respective owners. No external runtime image requests. Review readability on narrow screens.
