@@ -44,4 +44,8 @@ The profile links to one published portfolio screenshot per product when a galle
 
 ## Minimal profile layout
 
-The root README is a concise landing page with three representative projects, a text-only technology stack and direct contact/resume links. Detailed project descriptions, interface previews and article content belong in the portfolio; engineering evidence and CI snapshots remain in their existing documents. The previous expanded profile is retained in [project and writing index](profile-details.md). Keep the required resume links in the root README. Review the rendered profile after merge.
+The root README is a concise landing page with three representative projects, a compact technology SVG with accessible alternative text and direct contact/resume links. Detailed project descriptions, interface previews and article content belong in the portfolio; engineering evidence and CI snapshots remain in their existing documents. The previous expanded profile is retained in [project and writing index](profile-details.md). Keep the required resume links in the root README. Review the rendered profile after merge.
+
+## Visual polish
+
+Three local contact badges and a compact two-row technology graphic keep the root README short. Technology tiles use original typographic abbreviations, not official vendor logos. Project status is plain text to avoid decorative badge clutter. No external badge service or new dependencies. Review both GitHub themes and narrow screens after merge.
