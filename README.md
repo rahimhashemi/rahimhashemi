@@ -50,6 +50,15 @@ Public source repositories support direct code review; private product case stud
 
 These independent products have private source code. Their public case studies describe engineering decisions and limitations, not employer deliverables or verified production guarantees.
 
+### Product interface previews
+
+| CoinScope — market overview | FreelanceHunter — opportunity radar |
+| --- | --- |
+| [![CoinScope market indices and reference prices](https://rahimhashemi.github.io/project-media/coinscope/market-overview.webp)](https://rahimhashemi.github.io/projects/coinscope/) | [![FreelanceHunter rule-based project scoring and evidence coverage](https://rahimhashemi.github.io/project-media/freelancehunter/opportunity-radar.webp)](https://rahimhashemi.github.io/projects/freelancehunter/) |
+| [More screenshots](https://rahimhashemi.github.io/projects/coinscope/) · [Public beta](https://coinscope.arzmind.ir) | [More screenshots and architecture](https://rahimhashemi.github.io/projects/freelancehunter/) |
+
+Actual interfaces at capture time, not live data. DealHunter remains a [documented prototype](https://rahimhashemi.github.io/projects/dealhunter/) without a published screenshot.
+
 ## Technical writing
 
 [English blog](https://rahimhashemi.github.io/blog/) · [وبلاگ فارسی](https://rahimhashemi.github.io/fa/blog/)
