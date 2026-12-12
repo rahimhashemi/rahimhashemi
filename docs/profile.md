@@ -37,3 +37,7 @@ The existing weekly/manual refresh also queries the latest master push run for t
 ## Profile consistency
 
 Run `node --test scripts/profile-consistency.test.mjs` and `node scripts/profile-consistency.mjs` for offline checks of local Markdown targets, required resume links and bilingual article pairs. Scheduled/manual master runs additionally check portfolio HTTP responses, same-origin redirects and PDF content types in a separate read-only job. Network failures fail that job, not PR verification or snapshot refresh. The parser supports the simple inline Markdown links used here, not arbitrary Markdown or anchor validation. These checks do not compare translated prose, PDF contents, job titles or numerical claims; those remain editorial review tasks. The portfolio owns its bilingual profile data and PDF generation.
+
+## Product interface previews
+
+The profile links to one published portfolio screenshot per product when a gallery exists. The portfolio owns the media, captions and capture context; no image duplication or synthetic screenshots. Keep preview links within the portfolio origin so scheduled profile link checks include the image URLs. Review the rendered profile on mobile and desktop and verify public image delivery after deployment. DealHunter remains text-only until an approved real screenshot is available. Screenshots are historical interface captures, not live market or project data.
