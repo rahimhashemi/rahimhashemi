@@ -29,3 +29,7 @@ node scripts/profile-stats.mjs --refresh
 ````
 
 The final command needs public GitHub API access. Inspect the diff before committing. After merge, manually run the workflow once and review the rendered GitHub profile in both themes and on mobile. Profile sidebar links and pinned repositories are managed through GitHub settings, not README changes.
+
+## Project quality snapshot
+
+The existing weekly/manual refresh also queries the latest master push run for three explicitly selected public workflows. It uses unauthenticated public API access, bounded request timeouts and no private data. HTTP or malformed-response failures stop the refresh before publication; the prior dated snapshot remains visible. Empty results are Unknown. The initial snapshot is explicitly unobserved. Run `node --test scripts/project-quality.test.mjs` locally; `node scripts/project-quality.mjs` requires API access. No test counts, coverage or release status are inferred from workflow conclusions.

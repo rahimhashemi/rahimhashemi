@@ -70,6 +70,10 @@ These independent products have private source code. Their public case studies d
 | Reliability & delivery | Docker, Linux, Maven, GitHub Actions, GitLab CI, Splunk |
 | Data & modeling | Python, statistical modeling, Monte Carlo simulation |
 
+## Project quality
+
+[Public project CI dashboard](docs/project-quality.md) — weekly snapshot of selected public master workflows, with direct run links and explicit unknown states.
+
 ## GitHub activity
 
 [![Public repository snapshot: repository count, primary languages and latest push](assets/github-stats.svg)](data/public-stats.json)
