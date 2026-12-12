@@ -1,16 +1,18 @@
 <div align="center">
 
-![Rahim Hashemi — Java Backend Engineer, FinTech and Digital Banking](assets/banner.svg)
+![Rahim Hashemi — Senior Java Backend Engineer, FinTech and Digital Banking](assets/banner.svg)
 
 [![Portfolio](assets/portfolio.svg)](https://rahimhashemi.github.io/) [![Resume](assets/resume.svg)](https://rahimhashemi.github.io/resume/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/rahim-hashemi-shahraki/)
 
-[English CV (PDF)](https://rahimhashemi.github.io/rahim-hashemi-cv.pdf) · [پورتفولیو فارسی](https://rahimhashemi.github.io/fa/) · [رزومه فارسی (PDF)](https://rahimhashemi.github.io/rahim-hashemi-cv-fa.pdf)
+[English CV (PDF)](https://rahimhashemi.github.io/rahim-hashemi-cv.pdf)
+
+[پورتفولیو فارسی](https://rahimhashemi.github.io/fa/) · [رزومه فارسی](https://rahimhashemi.github.io/rahim-hashemi-cv-fa.pdf)
 
 </div>
 
 ## About
 
-Java backend engineer focused on digital banking, secure APIs, reactive workflows and reliable financial integrations.
+Senior Java Backend Engineer with 10+ years of experience building secure, scalable banking and financial systems. Focused on reactive architectures, distributed systems, API security and reliable financial integrations.
 
 ## Featured engineering work
 
@@ -24,9 +26,9 @@ Java backend engineer focused on digital banking, secure APIs, reactive workflow
 
 ## Technology stack
 
-**Core expertise** — Java · IBM Db2 · WebFlux / Reactor
+**Core expertise**
 
-![Spring Boot](assets/stack/spring-boot.svg) ![Spring Security](assets/stack/spring-security.svg) ![PostgreSQL](assets/stack/postgresql.svg) ![Redis](assets/stack/redis.svg) ![Kafka](assets/stack/kafka.svg)
+![Java](assets/stack/java.svg) ![IBM Db2](assets/stack/db2.svg) ![WebFlux / Reactor](assets/stack/reactive.svg) ![Spring Boot](assets/stack/spring-boot.svg) ![Spring Security](assets/stack/spring-security.svg) ![PostgreSQL](assets/stack/postgresql.svg) ![Redis](assets/stack/redis.svg) ![Kafka](assets/stack/kafka.svg)
 
 **Engineering & delivery**
 

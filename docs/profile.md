@@ -57,3 +57,7 @@ The compact graphic separates core expertise, engineering tools and additional t
 ## Responsive stack presentation
 
 Independent local SVG icons replace the fixed-width stack panel in the root README. Markdown headings and inline images allow wrapping on narrow screens. Icon paths reuse the existing Simple Icons artwork with brand-inspired colors; Java, Db2 and WebFlux/Reactor remain readable text. Neutral label backgrounds support both themes. The previous graphic is retained for compatibility. Review actual GitHub rendering after merge.
+
+## Professional identity alignment
+
+Align the banner and introduction with the Senior title and 10+ years stated in the public GitHub bio. Separate English and Persian resume links. Java, Db2 and reactive architecture use original illustrative pictograms, not official brand logos. Adjust contrast of Kafka, Splunk and PostgreSQL marks. Review rendered desktop and mobile in both themes.
