@@ -1,10 +1,10 @@
 # Profile design and public statistics
 
-The profile README uses repository-local SVGs with a fixed navy/teal palette and accessible labels. The contact links point to the owner-approved LinkedIn profile, public portfolio and both localized PDF resumes. The text technology table remains available independently of images. No external badge, analytics, profile-view counter or statistics service is used.
+The profile README uses repository-local SVGs with a fixed navy/teal palette and accessible labels. The contact links point to the owner-approved LinkedIn profile, public portfolio and the English PDF resume. The text technology table remains available independently of images. No external badge, analytics, profile-view counter or statistics service is used.
 
 ## Portfolio integration
 
-The README links to both blog indexes and selected bilingual articles, plus the Persian PDF resume. Keep article links paired by slug. Before updating these links, verify the portfolio master deployment and its deployed-resource checks; after merging, review the rendered profile and open the links manually. The portfolio owns article content and PDF generation; do not duplicate them here.
+The profile currently exposes English portfolio and resume links only. Persian portfolio content remains available in the separate portfolio repository for future restoration. Before updating these links, verify the portfolio master deployment and its deployed-resource checks; after merging, review the rendered profile and open the links manually. The portfolio owns article content and PDF generation; do not duplicate them here.
 
 ## Recruiter navigation
 
@@ -36,7 +36,7 @@ The existing weekly/manual refresh also queries the latest master push run for t
 
 ## Profile consistency
 
-Run `node --test scripts/profile-consistency.test.mjs` and `node scripts/profile-consistency.mjs` for offline checks of local Markdown targets, required resume links and bilingual article pairs. Scheduled/manual master runs additionally check portfolio HTTP responses, same-origin redirects and PDF content types in a separate read-only job. Network failures fail that job, not PR verification or snapshot refresh. The parser supports the simple inline Markdown links used here, not arbitrary Markdown or anchor validation. These checks do not compare translated prose, PDF contents, job titles or numerical claims; those remain editorial review tasks. The portfolio owns its bilingual profile data and PDF generation.
+Run `node --test scripts/profile-consistency.test.mjs` and `node scripts/profile-consistency.mjs` for offline checks of local Markdown targets, required English resume links and English counterparts for any optional Persian article links. Scheduled/manual master runs additionally check portfolio HTTP responses, same-origin redirects and PDF content types in a separate read-only job. Network failures fail that job, not PR verification or snapshot refresh. The parser supports the simple inline Markdown links used here, not arbitrary Markdown or anchor validation. These checks do not compare translated prose, PDF contents, job titles or numerical claims; those remain editorial review tasks. The portfolio owns its bilingual profile data and PDF generation.
 
 ## Product interface previews
 
@@ -60,4 +60,4 @@ Independent local SVG icons replace the fixed-width stack panel in the root READ
 
 ## Professional identity alignment
 
-Align the banner and introduction with the Senior title and 10+ years stated in the public GitHub bio. Separate English and Persian resume links. Java, Db2 and reactive architecture use original illustrative pictograms, not official brand logos. Adjust contrast of Kafka, Splunk and PostgreSQL marks. Review rendered desktop and mobile in both themes.
+Align the banner and introduction with the Senior title and 10+ years stated in the public GitHub bio. The earlier bilingual navigation is temporarily replaced by English-only links. Java, Db2 and reactive architecture use original illustrative pictograms, not official brand logos. Adjust contrast of Kafka, Splunk and PostgreSQL marks. Review rendered desktop and mobile in both themes.

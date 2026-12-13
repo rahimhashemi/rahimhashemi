@@ -10,3 +10,5 @@ test('remote errors and wrong PDF type fail',async()=>{
   await assert.rejects(checkRemote('https://rahimhashemi.github.io/a.pdf',async()=>new Response('html',{headers:{'content-type':'text/html'}})),/expected PDF/);
   await checkRemote('https://rahimhashemi.github.io/a.pdf',async()=>new Response('pdf',{headers:{'content-type':'application/pdf'}}));
 });
+
+test('English-only profile does not require Persian links',()=>assert.doesNotThrow(()=>checkRequired('[Resume](https://rahimhashemi.github.io/resume/) [CV](https://rahimhashemi.github.io/rahim-hashemi-cv.pdf) [Article](https://rahimhashemi.github.io/blog/example/)')));
