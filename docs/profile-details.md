@@ -4,7 +4,7 @@
 
 [![LinkedIn](../assets/linkedin.svg)](https://www.linkedin.com/in/rahim-hashemi-shahraki/) [![Engineering portfolio](../assets/portfolio.svg)](https://rahimhashemi.github.io/) [![Download English CV](../assets/cv.svg)](https://rahimhashemi.github.io/rahim-hashemi-cv.pdf)
 
-[پورتفولیو فارسی](https://rahimhashemi.github.io/fa/) · [Technical resume](https://rahimhashemi.github.io/resume/) · [رزومه فارسی (PDF)](https://rahimhashemi.github.io/rahim-hashemi-cv-fa.pdf)
+[Technical resume](https://rahimhashemi.github.io/resume/)
 
 </div>
 
@@ -61,12 +61,12 @@ Actual interfaces at capture time, not live data. DealHunter remains a [document
 
 ## Technical writing
 
-[English blog](https://rahimhashemi.github.io/blog/) · [وبلاگ فارسی](https://rahimhashemi.github.io/fa/blog/)
+[English blog](https://rahimhashemi.github.io/blog/)
 
-| Article | Focus | فارسی |
-| --- | --- | --- |
-| [Refresh token rotation](https://rahimhashemi.github.io/blog/refresh-token-rotation/) | Session lifecycle, token reuse and security trade-offs. | [نسخه فارسی](https://rahimhashemi.github.io/fa/blog/refresh-token-rotation/) |
-| [Market-data freshness](https://rahimhashemi.github.io/blog/market-data-freshness/) | Freshness-aware market views and reliability trade-offs. | [نسخه فارسی](https://rahimhashemi.github.io/fa/blog/market-data-freshness/) |
+| Article | Focus |
+| --- | --- |
+| [Refresh token rotation](https://rahimhashemi.github.io/blog/refresh-token-rotation/) | Session lifecycle, token reuse and security trade-offs. |
+| [Market-data freshness](https://rahimhashemi.github.io/blog/market-data-freshness/) | Freshness-aware market views and reliability trade-offs. |
 
 ## Technology stack
 

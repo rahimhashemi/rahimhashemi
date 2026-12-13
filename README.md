@@ -6,8 +6,6 @@
 
 [English CV (PDF)](https://rahimhashemi.github.io/rahim-hashemi-cv.pdf)
 
-[پورتفولیو فارسی](https://rahimhashemi.github.io/fa/) · [رزومه فارسی](https://rahimhashemi.github.io/rahim-hashemi-cv-fa.pdf)
-
 </div>
 
 ## About
@@ -42,6 +40,6 @@ Additional engineering tools: R2DBC · Mockito · Testcontainers · Docker Compo
 
 ## Technical writing
 
-[English blog](https://rahimhashemi.github.io/blog/) · [وبلاگ فارسی](https://rahimhashemi.github.io/fa/blog/)
+[English blog](https://rahimhashemi.github.io/blog/)
 
 [Public repository snapshot](data/public-stats.json) · [Profile methodology](docs/profile.md)

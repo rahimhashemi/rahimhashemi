@@ -25,14 +25,11 @@ export async function checkRemote(url, fetcher = fetch) {
   } finally { await response.body?.cancel(); }
 }
 export function checkRequired(markdown) {
-  const required = ['https://rahimhashemi.github.io/resume/', 'https://rahimhashemi.github.io/fa/', 'https://rahimhashemi.github.io/rahim-hashemi-cv.pdf', 'https://rahimhashemi.github.io/rahim-hashemi-cv-fa.pdf'];
+  const required = ['https://rahimhashemi.github.io/resume/', 'https://rahimhashemi.github.io/rahim-hashemi-cv.pdf'];
   const targets = portfolioTargets(markdown);
   for (const url of required) if (!targets.includes(url)) throw new Error('Missing required link: ' + url);
   for (const url of targets.filter(url => url.includes('/fa/blog/') && !url.endsWith('/fa/blog/'))) {
     if (!targets.includes(url.replace('/fa/blog/', '/blog/'))) throw new Error('Missing English counterpart: ' + url);
-  }
-  for (const url of targets.filter(url => url.includes('/blog/') && !url.includes('/fa/blog/') && !url.endsWith('/blog/'))) {
-    if (!targets.includes(url.replace('/blog/', '/fa/blog/'))) throw new Error('Missing Persian counterpart: ' + url);
   }
 }
 async function main() {
