@@ -1,6 +1,6 @@
 <div align="center">
 
-![Rahim Hashemi — Senior Java Backend Engineer, FinTech and Digital Banking](assets/banner.svg)
+![Rahim Hashemi Shahraki — Senior Java Backend Engineer, FinTech and Digital Banking](assets/banner.svg)
 
 [![Portfolio](assets/portfolio.svg)](https://rahimhashemi.github.io/) [![Resume](assets/resume.svg)](https://rahimhashemi.github.io/resume/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/rahim-hashemi-shahraki/)
 
