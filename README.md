@@ -22,6 +22,10 @@ Senior Java Backend Engineer with 10+ years of experience building secure, scala
 
 [More projects and product screenshots](https://rahimhashemi.github.io/) · [Engineering evidence](docs/engineering-evidence.md) · [Public project CI](docs/project-quality.md)
 
+## Open source contributions
+
+- [Bucket4j](https://github.com/bucket4j/bucket4j) — Implemented memory-mapped bucket storage using one-nio, including concurrency tests and JMH benchmarks. [#655](https://github.com/bucket4j/bucket4j/pull/655) · Released in 8.24.0.
+
 ## Technology stack
 
 **Core expertise**
