@@ -24,7 +24,7 @@ Senior Java Backend Engineer with 10+ years of experience building secure, scala
 
 ## Open source contributions
 
-- [Bucket4j](https://github.com/bucket4j/bucket4j) — Implemented memory-mapped bucket storage using one-nio, including concurrency tests and JMH benchmarks. [#655](https://github.com/bucket4j/bucket4j/pull/655) · Released in 8.24.0.
+- [Bucket4j](https://github.com/bucket4j/bucket4j) — Implemented one-nio off-heap and memory-mapped storage backends, with concurrency tests and JMH benchmarks. [#651](https://github.com/bucket4j/bucket4j/pull/651), [#655](https://github.com/bucket4j/bucket4j/pull/655) · Released in 8.24.0.
 
 ## Technology stack
 
